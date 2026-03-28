@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VoxPrep AI — AI Interview Preparation Platform
 
 ## Quick Start
@@ -57,3 +58,7 @@ src/
 - **Frontend**: Next.js 14, React, TailwindCSS, Framer Motion, Recharts
 - **Backend**: Next.js API Routes, OpenAI GPT-4
 - **AI Engine**: Adaptive questioning, resume analysis, behavioral scoring
+=======
+# Voxprep-ai
+Starup based ai tech
+>>>>>>> 8bf29279a91ac470b5286532541fb224bd75833a
