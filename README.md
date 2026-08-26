@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # VoxPrep AI — AI Interview Preparation Platform
 
 ## Quick Start
@@ -61,4 +60,3 @@ src/
 =======
 # Voxprep-ai
 Starup based ai tech
->>>>>>> 8bf29279a91ac470b5286532541fb224bd75833a
